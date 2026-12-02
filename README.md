@@ -43,5 +43,5 @@
 
 Ищу команду, где смогу расти как бэкенд-инженер и приносить пользу реальному проекту.
 
-### 📱 Контакты:
+### Контакты:
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/AnnBogd_dev)
